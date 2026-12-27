@@ -87,7 +87,7 @@ def head(title, desc, path, schema=None, depth=0):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image" content="{SITE}/assets/og-image.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b6e8a">
 <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
