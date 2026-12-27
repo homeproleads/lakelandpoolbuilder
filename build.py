@@ -185,7 +185,7 @@ def quote_form(depth=0, compact=False):
     </label>
   </div>
   <label>Project details (optional)<textarea name="details" rows="3" placeholder="Yard size, HOA, preferred pool type, anything else"></textarea></label>
-  <label class="consent"><input type="checkbox" name="consent" value="yes" required> <span>I agree that {NAME}, an independent referral service, may share my information with local pool contractors so they can contact me about my project. See the <a href="{prefix}privacy.html">Privacy Policy</a>.</span></label>
+  <label class="consent"><input type="checkbox" name="consent" value="yes" required> <span>I agree that {NAME}, an independent referral service, may share my information with an independent, licensed local pool contractor so they can contact me about my project. See the <a href="{prefix}privacy.html">Privacy Policy</a>.</span></label>
   <button class="btn btn-primary" type="submit">Request My Free Quote</button>
   <p class="fine">Free, no obligation. {NAME} is a referral service, not a contractor.</p>
 </form>"""
@@ -251,8 +251,8 @@ home = head("Inground Pool Builders in Lakeland, FL | Free Quotes from Local Con
     <h2>How It Works</h2>
     <ol class="steps">
       <li><strong>Send your request.</strong> Share your project type, ZIP code, budget range, and timeline using the form.</li>
-      <li><strong>We match you locally.</strong> Your request is shared with licensed, insured pool contractors who serve your area.</li>
-      <li><strong>Compare and decide.</strong> Contractors contact you directly with their own quotes. You choose who to hire, or no one at all.</li>
+      <li><strong>We match you locally.</strong> Your request goes to a licensed, insured pool contractor who serves your area.</li>
+      <li><strong>Get your quote.</strong> The contractor contacts you directly with their own quote. You choose who to hire, or no one at all.</li>
     </ol>
   </div>
 </section>
@@ -426,7 +426,7 @@ contact = head("Get a Free Pool Quote in Lakeland, FL | Lakeland Pool Builder",
     "/contact.html") + f"""
 <section class="page-head"><div class="wrap">
   <h1>Get a Free Pool Quote</h1>
-  <p class="lead">Tell us about your project. We'll share your request with licensed, insured local pool contractors who serve your area.</p>
+  <p class="lead">Tell us about your project. We'll pass your request to a licensed, insured local pool contractor who serves your area.</p>
   {phone_block()}
 </div></section>
 <div class="wrap content narrow">
@@ -455,11 +455,11 @@ privacy = head("Privacy Policy | Lakeland Pool Builder", "How Lakeland Pool Buil
 <p>When you submit a quote request, we collect the information you enter: your name, phone number, email address, ZIP code, project type, budget range, timeline, and any project details you add. If you call a phone number listed on this site, the call may be forwarded and logged by our call-tracking provider, including the calling number, date, time, and duration.</p>
 <p>Like most websites, our hosting provider may automatically record technical information such as IP address, browser type, and pages requested in server logs.</p>
 <h2>How we use it</h2>
-<p>We use this information to respond to your request and to share it with one or more independent local pool contractors so they can contact you about your project. We may also use it to measure which requests and calls came from this website and to arrange referral or marketing agreements with contractors.</p>
+<p>We use this information to respond to your request and to share it with an independent, licensed local pool contractor we partner with so they can contact you about your project. We may also use it to measure which requests and calls came from this website and to arrange referral or marketing agreements with contractors.</p>
 <h2>Who we share it with</h2>
-<p>We share quote request details with pool contractors who may be able to serve your project. We use service providers to operate the site and deliver form submissions, including GitHub (hosting) and FormSubmit (form delivery by email). We do not sell your information to unrelated third parties for their own marketing.</p>
+<p>We share quote request details with the independent licensed pool contractor we partner with. We use service providers to operate the site and deliver form submissions, including GitHub (hosting) and FormSubmit (form delivery by email). We do not sell your information to unrelated third parties for their own marketing.</p>
 <h2>Your choices</h2>
-<p>You can ask us to delete the information you submitted or to stop sharing it by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>. Contractors who already received your information handle it under their own policies.</p>
+<p>You can ask us to delete the information you submitted or to stop sharing it by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>. A contractor who already received your information handles it under their own policies.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 </div>
