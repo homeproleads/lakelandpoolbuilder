@@ -103,7 +103,7 @@ def head(title, desc, path, schema=None, depth=0):
     <label for="nav-toggle" class="nav-btn" aria-hidden="true">Menu</label>
     <nav class="nav" aria-label="Main">
       {"".join(f'<a href="{prefix + (h[1:] if h != "/" else "index.html")}">{t}</a>' for h, t in NAV)}
-      <a class="btn btn-call" data-phone-link href="contact.html" hidden>Call</a>
+      <a class="btn btn-call" data-phone-link href="{prefix}contact.html" hidden>Call</a>
     </nav>
   </div>
 </header>
